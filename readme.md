@@ -6,7 +6,7 @@
 
 [![Version](https://img.shields.io/badge/version-0.0.1_beta-blue.svg?style=for-the-badge)](#)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg?style=for-the-badge)](#)
-[![Status](https://img.shields.io/badge/status-Active-success.svg?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/status-Inactive-lightgray.svg?style=for-the-badge)](#)
 
 </div>
 
